@@ -1,0 +1,9 @@
+[project]
+name = "aiprediction-mcp"
+version = "1.0.0"
+description = "Prepare forecast briefs and evaluate resolved binary predictions over MCP."
+requires-python = ">=3.11"
+dependencies = ["mcp>=1.26,<2", "pydantic>=2.11,<3"]
+
+[project.urls]
+Homepage = "https://aiprediction.io/"
