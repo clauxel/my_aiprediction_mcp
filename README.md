@@ -1,5 +1,7 @@
 # AI Prediction Forecast Tools
 
+[![Listed on Open Source Alternative](https://opensourcealternative.dev/badges/listed.svg)](https://opensourcealternative.dev/)
+
 A local MCP server for preparing decision questions and checking the accuracy of binary forecasts. Use it with [AI Prediction](https://aiprediction.io/) or your own forecast log.
 
 The server runs over standard input and output. Once installed, the three tools work offline without API keys. They process the arguments supplied by your MCP client, do not save a forecast history and do not call a prediction model.
